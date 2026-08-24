@@ -13,6 +13,9 @@
 **グラフィック画面**
 - [グラフィック画面](Graphics)
 
+**時間と割り込み**
+- [時間と割り込み](Timing-and-Interrupts)
+
 **BIOS / DOS**
 - [DOS ファンクション](DOS-Functions)
 - [常駐プログラム（TSR）](TSR)

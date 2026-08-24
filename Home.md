@@ -34,6 +34,10 @@ PC-98 の I/O ポート、BIOS コール、テキスト/グラフィック VRAM�
 
 - **[グラフィック画面](Graphics)** — プレーンの配置、点の打ち方、パレット、GRCG
 
+### 時間と割り込み
+
+- **[時間と割り込み](Timing-and-Interrupts)** — 垂直帰線の待ち方、タイマ割り込み、ハンドラの差し込み
+
 ### BIOS / DOS
 
 - **[DOS ファンクション](DOS-Functions)** — INT 21h。ファイルの読み書き、エラー判定、FreeDOS と MS-DOS の違い
