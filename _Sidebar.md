@@ -20,5 +20,8 @@
 - [DOS ファンクション](DOS-Functions)
 - [常駐プログラム（TSR）](TSR)
 
+**サウンド**
+- [サウンド](Sound)
+
 **メモリ**
 - [メモリマップ](Memory-Map)
