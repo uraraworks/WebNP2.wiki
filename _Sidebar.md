@@ -9,5 +9,8 @@
 **キーボード**
 - [キーボード](Keyboard)
 
+**グラフィック画面**
+- [グラフィック画面](Graphics)
+
 **BIOS / DOS**
 - [DOS ファンクション](DOS-Functions)
