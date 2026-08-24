@@ -31,7 +31,7 @@ PC-98 の I/O ポート、BIOS コール、テキスト/グラフィック VRAM�
 
 ### BIOS / DOS
 
-- （準備中）
+- **[DOS ファンクション](DOS-Functions)** — INT 21h。ファイルの読み書き、エラー判定、FreeDOS と MS-DOS の違い
 
 ## ページの読み方
 

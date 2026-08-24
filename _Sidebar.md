@@ -8,3 +8,6 @@
 
 **キーボード**
 - [キーボード](Keyboard)
+
+**BIOS / DOS**
+- [DOS ファンクション](DOS-Functions)
